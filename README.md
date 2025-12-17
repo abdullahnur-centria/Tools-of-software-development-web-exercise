@@ -1,4 +1,4 @@
-## <Md Abdullah Ibne Shahid Nur> Web exercise
+Md Abdullah Ibne Shahid Nur Web exercise
 
 ### Markdown Tutorial Answers
 
